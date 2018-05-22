@@ -1,1 +1,2 @@
 - T. Akazaki, S. Liu, Y. Yamagata, Y. Duan, and J. Hao, “Falsification of Cyber-Physical Systems Using Deep Reinforcement Learning,” in the 22nd International Symposium on Formal Methods, 2018. [arXiv](https://arxiv.org/abs/1805.00200)
+- Y. Fujita and M. Shin-ichi, “Clipped Action Policy Gradient,” in ICML, 2018. [arXiv](https://arxiv.org/abs/1802.07564)
