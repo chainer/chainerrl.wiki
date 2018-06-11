@@ -1,5 +1,4 @@
 - T. Akazaki, S. Liu, Y. Yamagata, Y. Duan, and J. Hao, “Falsification of Cyber-Physical Systems Using Deep Reinforcement Learning,” in the 22nd International Symposium on Formal Methods, 2018. [arXiv](https://arxiv.org/abs/1805.00200)
-- Self-Consistent Trajectory Autoencoder: Hierarchical Reinforcement Learning with Trajectory Embeddings
 - J. D. C. Yuxuan, L. Abhishek, G. Benjamin, E. Pieter, and A. Sergey, “Self-Consistent Trajectory Autoencoder : Hierarchical Reinforcement Learning with Trajectory Embeddings,” in ICML, 2018. [arXiv](https://arxiv.org/abs/1806.02813)
 - Y. Fujita and M. Shin-ichi, “Clipped Action Policy Gradient,” in ICML, 2018. [arXiv](https://arxiv.org/abs/1802.07564)
 - 橋本さゆり, 金子晃, and 小林一郎, “深層強化学習を用いたロボットの自然言語による制御への取組み,” in 言語処理学会 第24回年次大会 発表論文集, 2018.
